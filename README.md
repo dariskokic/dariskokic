@@ -1,4 +1,15 @@
-## Hi there 👋
+## Hello! 👋
+I'm Daris, a university student studying computer science.
+- Currently in the university of Marie & Louis Pasteur in the city of Belfort in France.
+- Passionate about making video games, solving code and so much more!
+- I dream of one day becoming a game-developer.
+
+## A couple of my projects
+
+|Repositories |Link |Description |
+|-------------|-----|------------|
+|[Portfolio](https://github.com/dariskokic/Portfolios/tree/main) |[GitHub Pages]([My Portfolio](https://dariskokic.github.io/Portfolios/) |My personal portfolio Website |
+|[Arkane Studios Website](https://github.com/dariskokic/Arkane-Projet-SAE) |[GitHub Pages](https://dariskokic.github.io/Arkane-Projet-SAE/) |A Website following a client's specifications. |
 
 <!--
 **dariskokic/dariskokic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
