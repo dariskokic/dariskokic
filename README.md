@@ -8,7 +8,7 @@ I'm Daris, a university student studying computer science.
 
 |Repositories                                                              |Link                                                            |Description                                       |Languages Used |
 |--------------------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------------|---------------|
-|[Portfolio](https://github.com/dariskokic/Portfolios/tree/main)           |[GitHub Pages](https://dariskokic.github.io/Portfolios/)        |My personal portfolio Website.                    |HTML, CSS      |
+|[Portfolio](https://github.com/dariskokic/Portfolios/tree/main)           |[GitHub Pages](https://dariskokic.github.io/Portfolios/)        |My personal portfolio Website.                    |<p align="center"> <img src="https://github.com/dariskokic/dariskokic/blob/main/src/images/html5.svg" height="40"> <img src="https://github.com/dariskokic/dariskokic/blob/main/src/images/css.svg" height="40"> </p>     |
 |[Arkane Studios Website](https://github.com/dariskokic/Arkane-Projet-SAE) |[GitHub Pages](https://dariskokic.github.io/Arkane-Projet-SAE/) |A Website following a client's specifications.    |HTML, CSS, JS  |
 |[R2D2 Voice TTS & STT](https://github.com/dariskokic/R2D2)                |No Links                                                        |Text to Speech & Speech to Text with R2D2's voice |Java           |
 
