@@ -55,7 +55,7 @@ I'm Daris, a university student studying computer science.
 ![](https://img.shields.io/badge/audacity-mediumblue?style=for-the-badge&logo=audacity) <!-- Audacity -->
 
 ## 📊 My Statistics
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=dariskokic&layout=donut&langs_count=5&theme=date_night)](https://github-stats-extended.vercel.app/api/top-langs?username=dariskokic&layout=donut&langs_count=5&theme=date_night) [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)
 
 ## 📱 Socials
 <a href="https://www.instagram.com/zer0_problem/"><img src="https://github.com/dariskokic/dariskokic/blob/main/src/images/instagram.svg" height="40px"></a> &nbsp;
