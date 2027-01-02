@@ -1,11 +1,12 @@
 <div align="center"> 
-  <h1> Hello there! I'm Daris!</h1>
+  <img src="https://readmes.pages.dev/text/say/Hello there! I'm Daris/typing">
 </div>
 
 <div align="center"> 
   <img src="https://img.shields.io/badge/Languages-FR-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Languages-EN-red?style=for-the-badge">
 </div>
+
 
 ## Here's a Little About Me👨‍💻
 <p align="center"><a href="https://github.com/Jurredr/github-widgetbox"><img src="https://github-widgetbox.vercel.app/api/profile?username=dariskokic&data=followers,repositories,stars,commits&theme=dark"></a></p>
@@ -28,34 +29,16 @@ I'm Daris, a university student studying computer science.
 ## 📚 Education
 - Baccalaureate - Lycée Louis Armand (2025-2026)
 
-## 🛠️ Languages I Use
-- 🥇 ![](https://img.shields.io/badge/Java-red?style=for-the-badge) <!-- Java -->
-- 🥈 ![](https://img.shields.io/badge/C%23-indigo?style=for-the-badge) <!-- C# -->
-- 🥉 ![](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python) <!-- Python -->
-
-![](https://img.shields.io/badge/-HTML5-orange?style=for-the-badge&logo=html5&logoColor=white) <!-- HTML -->
-![](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css) <!-- CSS -->
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) <!-- JavaScript -->
-![](https://img.shields.io/badge/FLASK-lightblue?style=for-the-badge&logo=flask) <!-- Flask -->
-![](https://img.shields.io/badge/NGINX-darkgreen?style=for-the-badge&logo=nginx) <!-- Nginx -->
-![](https://img.shields.io/badge/SQLITE-teal?style=for-the-badge&logo=sqlite) <!-- SQLite -->
-![](https://img.shields.io/badge/mySQL-steelblue?style=for-the-badge&logo=mysql&logoColor=white) <!-- MySQL -->
-![](https://img.shields.io/badge/bash-green?style=for-the-badge&logo=gnubash&logoColor=white) <!-- Bash -->
-
-## ⚒️ Software I use
-- 🥇 ![](https://img.shields.io/badge/godot-white?style=for-the-badge&logo=godotengine) <!-- Godot Engine -->
-- 🥈 ![](https://img.shields.io/badge/unity-black?style=for-the-badge&logo=unity) <!-- Unity -->
-- 🥉 ![](https://img.shields.io/badge/IntellijIDEA-gray?style=for-the-badge&logo=intellijidea) <!-- IntelliJ IDEA -->
- 
-![](https://img.shields.io/badge/Webstorm-gray?style=for-the-badge&logo=webstorm) <!-- WebStorm -->
-![](https://img.shields.io/badge/pycharm-gray?style=for-the-badge&logo=pycharm) <!-- PyCharm -->
-![](https://img.shields.io/badge/rider-gray?style=for-the-badge&logo=rider) <!-- Rider -->
-![](https://img.shields.io/badge/figma-orangered?style=for-the-badge&logo=figma&logoColor=white) <!-- Figma -->
-![](https://img.shields.io/badge/aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white) <!-- Aseprite -->
-![](https://img.shields.io/badge/audacity-mediumblue?style=for-the-badge&logo=audacity) <!-- Audacity -->
+## 🖥️ What I use
+|🛠️ Languages I Use|⚒️ Software I use|
+|---------------------|--------------------|
+|- 🥇 ![](https://img.shields.io/badge/Java-red?style=for-the-badge) <!-- Java -->|- 🥇 ![](https://img.shields.io/badge/godot-white?style=for-the-badge&logo=godotengine) <!-- Godot Engine -->
+|- 🥈 ![](https://img.shields.io/badge/C%23-indigo?style=for-the-badge) <!-- C# -->|- 🥈 ![](https://img.shields.io/badge/unity-black?style=for-the-badge&logo=unity) <!-- Unity -->
+|- 🥉 ![](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python) <!-- Python -->|- 🥉 ![](https://img.shields.io/badge/IntellijIDEA-gray?style=for-the-badge&logo=intellijidea) <!-- IntelliJ IDEA -->
+|![](https://img.shields.io/badge/-HTML5-orange?style=for-the-badge&logo=html5&logoColor=white) <!-- HTML --> ![](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css) <!-- CSS --> ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) <!-- JavaScript --> ![](https://img.shields.io/badge/FLASK-lightblue?style=for-the-badge&logo=flask) <!-- Flask --> ![](https://img.shields.io/badge/NGINX-darkgreen?style=for-the-badge&logo=nginx) <!-- Nginx --> ![](https://img.shields.io/badge/SQLITE-teal?style=for-the-badge&logo=sqlite) <!-- SQLite --> ![](https://img.shields.io/badge/mySQL-steelblue?style=for-the-badge&logo=mysql&logoColor=white) <!-- MySQL --> ![](https://img.shields.io/badge/bash-green?style=for-the-badge&logo=gnubash&logoColor=white) <!-- Bash --> |![](https://img.shields.io/badge/Webstorm-gray?style=for-the-badge&logo=webstorm) <!-- WebStorm --> ![](https://img.shields.io/badge/pycharm-gray?style=for-the-badge&logo=pycharm) <!-- PyCharm --> ![](https://img.shields.io/badge/rider-gray?style=for-the-badge&logo=rider) <!-- Rider --> ![](https://img.shields.io/badge/figma-orangered?style=for-the-badge&logo=figma&logoColor=white) <!-- Figma --> ![](https://img.shields.io/badge/aseprite-7D929E?style=for-the-badge&logo=aseprite&logoColor=white) <!-- Aseprite --> ![](https://img.shields.io/badge/audacity-mediumblue?style=for-the-badge&logo=audacity) <!-- Audacity --> |
 
 ## 📊 My Statistics
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=dariskokic&layout=donut&langs_count=5&theme=date_night)](https://github-stats-extended.vercel.app/api/top-langs?username=dariskokic&layout=donut&langs_count=5&theme=date_night) [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)](https://github-stats-extended.vercel.app/api?username=dariskokic&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=date_night)
 
 ## 📱 Socials
 <a href="https://www.instagram.com/zer0_problem/"><img src="https://github.com/dariskokic/dariskokic/blob/main/src/images/instagram.svg" height="40px"></a> &nbsp;
